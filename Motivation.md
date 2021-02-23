@@ -1,0 +1,1 @@
+About 2004, I asked myself, where some software writers place fragments not being uninstalled afterwards.
